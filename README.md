@@ -1,3 +1,4 @@
+# Gesture-Controlled Camera & Filter App
 
 Aplikasi kamera Computer Vision real-time berbasis **OpenCV**, **MediaPipe HandLandmarker**, dan **NumPy** yang memungkinkan pengguna memilih filter kamera menggunakan gestur tangan kiri dan mengambil foto dengan hitung mundur 3 detik menggunakan gestur tangan kanan.
 
